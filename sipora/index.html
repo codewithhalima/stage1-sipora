@@ -1,0 +1,499 @@
+
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>SIPORA | Sip the Magic</title>
+
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Bootstrap Icons -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+    <link rel="stylesheet" href="style.css">
+    <style>
+
+        /* HERO */
+        .hero {
+            padding: 65px 0;
+            background: linear-gradient(120deg, #fff1e4, #f9e5d5);
+        }
+
+        .hero h1 {
+            font-size: 75px;
+            font-weight: bold;
+            color: var(--brown);
+        }
+
+        .hero h1 em {
+            color: var(--coral);
+        }
+
+        .hero p {
+            color: var(--text);
+            font-family: Arial, sans-serif;
+            line-height: 1.8;
+            font-size: 17px;
+        }
+
+        .hero-logo {
+            width: 100%;
+            max-width: 450px;
+            mix-blend-mode: multiply;
+        }
+
+        /* BUTTONS */
+        .btn-sipora {
+            background-color: var(--brown);
+            color: white;
+            border-radius: 30px;
+            padding: 13px 25px;
+            border: 1px solid var(--brown);
+            font-family: Arial, sans-serif;
+            transition: 0.3s;
+        }
+
+        .btn-sipora:hover {
+            background-color: var(--coral);
+            color: white;
+            border-color: var(--coral);
+        }
+
+        .btn-outline-sipora {
+            border: 1px solid var(--brown);
+            color: var(--brown);
+            border-radius: 30px;
+            padding: 13px 25px;
+        }
+
+        .btn-outline-sipora:hover {
+            background-color: var(--brown);
+            color: white;
+        }
+
+        /* TITLES */
+        .section-title {
+            font-size: 45px;
+            color: var(--brown);
+        }
+
+        .section-text {
+            color: var(--text);
+            font-family: Arial, sans-serif;
+        }
+
+        .eyebrow {
+            color: var(--coral);
+            font-family: Arial, sans-serif;
+            font-weight: bold;
+            letter-spacing: 3px;
+            text-transform: uppercase;
+            font-size: 12px;
+        }
+
+        /* PRODUCTS */
+        .product-card {
+            background-color: var(--light);
+            border: 1px solid #efd9c8;
+            border-radius: 25px;
+            overflow: hidden;
+            transition: 0.3s;
+            height: 100%;
+        }
+
+        .product-card:hover {
+            transform: translateY(-7px);
+            box-shadow: 0 15px 30px #54220f20;
+        }
+
+        .product-image {
+            height: 250px;
+            background: linear-gradient(135deg, #f9e3d1, #efc8ad);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .choco-bg {
+            background: linear-gradient(135deg, #e8c5ae, #bd8060);
+        }
+
+        .product-card h3 {
+            color: var(--brown);
+        }
+
+        .product-card p {
+            color: var(--text);
+            font-family: Arial, sans-serif;
+            line-height: 1.6;
+        }
+
+        .product-content {
+            padding: 25px;
+        }
+
+        .product-circle {
+            width: 145px;
+            height: 145px;
+            border-radius: 50%;
+            background: radial-gradient(circle at 35% 25%, #c27a50, #7b391d 40%, #421708);
+            box-shadow: inset -12px -15px 20px #2d1008,
+                        inset 10px 8px 15px #e8a47e,
+                        0 15px 20px #54220f40;
+        }
+
+        .tea-circle {
+            background: radial-gradient(circle at 35% 25%, #d5b17a, #9b6837 40%, #51301a);
+        }
+
+        /* MAKE MY BOX */
+        .make-box {
+            background-color: var(--brown);
+            color: var(--cream);
+            padding: 65px 20px;
+        }
+
+        .make-box p {
+            color: #f0d6c5;
+            font-family: Arial, sans-serif;
+            line-height: 1.8;
+        }
+
+        /* CONTACT */
+        .contact-section {
+            padding: 70px 0;
+        }
+
+       
+    </style>
+</head>
+
+<body>
+
+<!-- ================= NAVBAR ================= -->
+
+<nav class="navbar navbar-expand-lg sticky-top">
+
+    <div class="container">
+
+        <!-- LOGO -->
+        <a class="navbar-brand d-flex align-items-center" href="index.html">
+            <img src="logo.png" alt="SIPORA Logo">
+            <span class="ms-2">SIPORA</span>
+        </a>
+        <!-- MENU MOBILE -->
+        <button class="navbar-toggler" type="button"
+            data-bs-toggle="collapse"
+            data-bs-target="#navbarMenu">
+
+            <span class="navbar-toggler-icon"></span>
+
+        </button>
+
+        <!-- NAVIGATION -->
+        <div class="collapse navbar-collapse" id="navbarMenu">
+
+            <ul class="navbar-nav ms-auto align-items-lg-center">
+
+                <li class="nav-item">
+                    <a class="nav-link active" href="index.html">
+                        Accueil
+                    </a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="catalogue.html">
+                        Catalogue
+                    </a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="makebox.html">
+                        Make My Box
+                    </a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="contact.html">
+                        Contact
+                    </a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="panier.html">
+                        <i class="bi bi-bag"></i> Panier
+                    </a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="profil.html">
+                        <i class="bi bi-person-circle"></i> Mon profil
+                    </a>
+                </li>
+
+            </ul>
+
+        </div>
+
+    </div>
+
+</nav>
+
+
+<!-- ================= ACCUEIL ================= -->
+
+<section class="hero" id="accueil">
+
+    <div class="container">
+
+        <div class="row align-items-center">
+
+            <!-- TEXT -->
+            <div class="col-lg-6">
+
+                <div class="eyebrow mb-3">
+                    Welcome to SIPORA
+                </div>
+
+                <h1>
+                    Sip the<br>
+                    <em>Magic.</em>
+                </h1>
+
+                <p class="my-4">
+                    Une pause, une surprise, un instant magique.
+
+                    Découvrez nos Tea Bombs et Choco Bombs,
+                    créées pour transformer chaque tasse
+                    en un moment gourmand.
+                </p>
+
+                <a href="catalogue.html" class="btn btn-sipora">
+                    Découvrir nos produits
+                </a>
+
+                <a href="makebox.html" class="btn btn-outline-sipora ms-2">
+                    Make My Box
+                </a>
+
+            </div>
+
+            <!-- LOGO -->
+            <div class="col-lg-6 text-center">
+
+                <img src="logo.png"
+                     class="hero-logo"
+                     alt="SIPORA Sip the Magic">
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- ================= CATALOGUE ================= -->
+
+<section class="py-5" id="catalogue">
+
+    <div class="container py-5">
+
+        <div class="text-center mb-5">
+
+            <div class="eyebrow">
+                Our Collections
+            </div>
+
+            <h2 class="section-title mt-2">
+                Notre Catalogue
+            </h2>
+
+            <p class="section-text">
+                Découvrez nos créations gourmandes.
+            </p>
+
+        </div>
+
+
+        <div class="row g-4">
+
+            <!-- TEA BOMB -->
+            <div class="col-md-6">
+
+                <div class="product-card">
+
+                    <div class="product-image">
+
+                        <div class="product-circle tea-circle"></div>
+
+                    </div>
+
+                    <div class="product-content">
+
+                        <div class="eyebrow">
+                            Tea Collection
+                        </div>
+
+                        <h3 class="mt-2">
+                            Tea Bombs 🍵
+                        </h3>
+
+                        <p>
+                            Des sphères délicates qui libèrent
+                            le thé et ses saveurs dans une tasse
+                            d'eau chaude.
+                        </p>
+
+                        <a href="contact.html" class="btn btn-sipora">
+                            Découvrir
+                        </a>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- CHOCO BOMB -->
+            <div class="col-md-6">
+
+                <div class="product-card">
+
+                    <div class="product-image choco-bg">
+
+                        <div class="product-circle"></div>
+
+                    </div>
+
+                    <div class="product-content">
+
+                        <div class="eyebrow">
+                            Chocolate Collection
+                        </div>
+
+                        <h3 class="mt-2">
+                            Choco Bombs 🍫
+                        </h3>
+
+                        <p>
+                            Des sphères chocolatées à faire fondre
+                            dans du lait chaud pour un moment
+                            ultra gourmand.
+                        </p>
+
+                        <a href="contact.html" class="btn btn-sipora">
+                            Découvrir
+                        </a>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- ================= MAKE MY BOX ================= -->
+
+<section class="make-box text-center" id="makebox">
+
+    <div class="container">
+
+        <div class="eyebrow">
+            Create your own box
+        </div>
+
+        <h2 class="section-title text-white my-3">
+            Make My Box 🎁
+        </h2>
+
+        <p class="mx-auto mb-4" style="max-width:650px">
+
+            Composez votre propre box en choisissant
+            vos Tea Bombs et Choco Bombs préférées.
+
+            Une box personnalisée pour vous ou
+            pour offrir à quelqu'un de spécial.
+
+        </p>
+
+        <a href="contact.html" class="btn btn-light rounded-pill px-4 py-3">
+            Créer ma box
+        </a>
+
+    </div>
+
+</section>
+
+
+<!-- ================= CONTACT ================= -->
+
+<section class="contact-section text-center" id="contact">
+
+    <div class="container">
+
+        <div class="eyebrow">
+            Contact Us
+        </div>
+
+        <h2 class="section-title my-3">
+            Parlons de votre prochaine pause !
+        </h2>
+
+        <p class="section-text mb-4">
+            Une question ou une commande ?
+            Nous sommes à votre écoute.
+        </p>
+
+        <a href="mailto:contact@sipora.tn"
+           class="btn btn-sipora">
+
+            <i class="bi bi-envelope"></i>
+            Contactez-nous
+
+        </a>
+
+    </div>
+
+</section>
+
+
+<!-- ================= FOOTER ================= -->
+
+<footer>
+
+    <div class="container">
+
+        <div class="row align-items-center text-center">
+
+            <div class="col-md-6">
+                © 2026 SIPORA - Sip the Magic ♡
+            </div>
+
+            <div class="col-md-6 mt-2 mt-md-0">
+                Made with love in Tunisia 🇹🇳
+            </div>
+
+        </div>
+
+    </div>
+
+</footer>
+
+
+<!-- BOOTSTRAP JS -->
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>
